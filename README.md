@@ -1,6 +1,6 @@
 <div align="center">
 
-![Capa do projeto](images/images/Capa-Projeto.png)
+![Capa do projeto](images/Capa-Projeto.png)
 
 # 🔐 Auditoria de Segurança com Kali Linux e Medusa
 
