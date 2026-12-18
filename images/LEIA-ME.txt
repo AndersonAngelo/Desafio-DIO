@@ -1,3 +1,0 @@
-Adicione aqui capturas reais do seu laboratório.
-Antes de publicar, oculte IPs públicos, nomes de usuário, senhas, cookies, tokens e dados pessoais.
-Não use imagens ilustrativas como evidência de resultados de testes.
